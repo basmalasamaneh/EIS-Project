@@ -1,0 +1,41 @@
+
+> eis-backend@0.2.0 start
+> node src/index.js
+
+🔐 DB Auth: SQL Server Authentication (user: sa)
+✅ Connected to SQL Server → DESKTOP-BM04HLF:1433/EIS_DB
+2026-06-27 01:38:27:3827 [32minfo[39m: [32m✅ Server listening on port 4000[39m
+2026-06-27 01:38:27:3827 [32minfo[39m: [32m📚 API Docs: http://localhost:4000/api-docs[39m
+2026-06-27 01:38:27:3827 [32minfo[39m: [32m🗄️  Database: SQL Server @ DESKTOP-BM04HLF:1433/EIS_DB[39m
+2026-06-27 01:38:27:3827 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:38:27 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 436.221 ms[39m
+[35m[39m
+2026-06-27 01:38:27:3827 [35mhttp[39m: [35m::ffff:127.0.0.1 - - [26/Jun/2026:22:38:27 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 436.014 ms[39m
+[35m[39m
+2026-06-27 01:39:14:3914 [35mhttp[39m: [35m::ffff:127.0.0.1 - - [26/Jun/2026:22:39:14 +0000] "POST /api/ai/driver-identification HTTP/1.1" 200 107 "-" "curl/8.20.0" - 6226.762 ms[39m
+[35m[39m
+2026-06-27 01:39:25:3925 [35mhttp[39m: [35m::ffff:127.0.0.1 - - [26/Jun/2026:22:39:25 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 18.097 ms[39m
+[35m[39m
+2026-06-27 01:39:25:3925 [35mhttp[39m: [35m::ffff:127.0.0.1 - - [26/Jun/2026:22:39:25 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 38.119 ms[39m
+[35m[39m
+2026-06-27 01:40:25:4025 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:40:25 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 397.325 ms[39m
+[35m[39m
+2026-06-27 01:40:25:4025 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:40:25 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 403.563 ms[39m
+[35m[39m
+2026-06-27 01:41:25:4125 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:41:25 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 379.002 ms[39m
+[35m[39m
+2026-06-27 01:41:25:4125 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:41:25 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 379.745 ms[39m
+[35m[39m
+2026-06-27 01:42:03:423 [35mhttp[39m: [35m::ffff:192.168.1.27 - - [26/Jun/2026:22:42:03 +0000] "GET / HTTP/1.1" 404 89 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 1.645 ms[39m
+[35m[39m
+2026-06-27 01:42:25:4225 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:42:25 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 377.250 ms[39m
+[35m[39m
+2026-06-27 01:42:25:4225 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:42:25 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 380.958 ms[39m
+[35m[39m
+2026-06-27 01:43:25:4325 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:43:25 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 362.555 ms[39m
+[35m[39m
+2026-06-27 01:43:25:4325 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:43:25 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 363.139 ms[39m
+[35m[39m
+2026-06-27 01:44:25:4425 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:44:25 +0000] "GET /api/emergency-alerts?status=PENDING HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 398.160 ms[39m
+[35m[39m
+2026-06-27 01:44:25:4425 [35mhttp[39m: [35m::1 - - [26/Jun/2026:22:44:25 +0000] "GET /api/dispatch/pending HTTP/1.1" 304 - "http://127.0.0.1:5174/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0" - 400.882 ms[39m
+[35m[39m

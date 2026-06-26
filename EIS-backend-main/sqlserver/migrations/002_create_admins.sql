@@ -1,0 +1,14 @@
+IF NOT EXISTS (SELECT 1 FROM sys.tables WHERE name = 'admins')
+BEGIN
+    CREATE TABLE admins (
+        id INT IDENTITY(1,1) PRIMARY KEY,
+        name NVARCHAR(255) NOT NULL,
+        email NVARCHAR(255) NOT NULL UNIQUE,
+        password_hash NVARCHAR(MAX) NOT NULL,
+        role NVARCHAR(50) NOT NULL,
+        region NVARCHAR(100),
+        created_at DATETIMEOFFSET NOT NULL DEFAULT SYSDATETIMEOFFSET(),
+        updated_at DATETIMEOFFSET NOT NULL DEFAULT SYSDATETIMEOFFSET()
+    );
+END
+GO
